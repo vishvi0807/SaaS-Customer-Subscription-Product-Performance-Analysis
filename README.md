@@ -1,1 +1,1 @@
-# IKEA Gifting Customer Analytics and-RFM Segmentation
+# IKEA Gifting Customer Analytics and RFM Segmentation
